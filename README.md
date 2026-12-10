@@ -25,8 +25,8 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 - 🎓 Mahasiswa **S1 Teknik Informatika**, Universitas Pamulang dengan fokus utama pada **Software Engineering** dan **Web Development**
 - 💻 Membangun aplikasi web *end-to-end* menggunakan ekosistem **JavaScript & TypeScript** (**React, Next.js, Node.js, Express.js**)
 - 🧱 Menerapkan prinsip **Object-Oriented Programming (OOP)** (*Inheritance* & *Composition*), *modular architecture*, dan *clean code*
-- 🗄️ Merancang skema **Relational Database** yang ternormalisasi (**MySQL / PostgreSQL**) lengkap dengan autentikasi dan *Role-Based Access Control* (RBAC)
-- 🚀 Terbiasa dengan alur pengembangan modern menggunakan **Git/GitHub**, pengujian endpoint dengan **Postman**, serta *deployment* aplikasi ke **Vercel**
+- 🗄️ Merancang skema **Relational Database** yang ternormalisasi (**MySQL / PostgreSQL / SQLite**) lengkap dengan autentikasi dan *Role-Based Access Control* (RBAC)
+- 🚀 Terbiasa dengan alur pengembangan modern menggunakan **Git/GitHub**, pengujian otomatis (**Vitest / Supertest** & **Postman**), serta *deployment* aplikasi ke **Vercel**
 - 💬 Ajak diskusi soal: **Full-Stack Web Dev, Software Architecture, REST API Design, atau Database Optimization**
 - ⚡ Fun fact: *Kode yang bersih dan terstruktur jauh lebih mudah dirawat daripada kode yang sekadar "jalan"*
 
@@ -38,35 +38,36 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 **Frontend Development**
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=1a1b26" />
 
 **Backend & API**
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1b26" />
 
 **Database & Backend-as-a-Service**
 
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1a1b26" />
 
 **Tools, Testing & Deployment**
 
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b26" />
 
 </div>
 
@@ -76,10 +77,10 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Frontend_Engineering-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Backend_%26_APIs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Clean_Code_%26_OOP-58A6FF?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Database_Design-00758F?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Frontend_Engineering-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Backend_%26_APIs-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Clean_Code_%26_OOP-58A6FF?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Database_Design-00758F?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1b26" />
 
 </div>
 
@@ -89,7 +90,7 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 | :--- | :--- |
 | 🎨 **Frontend Engineering** | Membangun UI web yang responsif, interaktif, dan *component-based* menggunakan React, Next.js, dan Tailwind CSS |
 | ⚙️ **Backend & API Development** | Merancang logika server, validasi data, autentikasi, serta RESTful API yang terstruktur dengan Node.js & Express.js |
-| 🗄️ **Database Architecture** | Perancangan skema relasional ternormalisasi, relasi antar-entitas, dan manajemen data pada MySQL maupun PostgreSQL |
+| 🗄️ **Database Architecture** | Perancangan skema relasional ternormalisasi, relasi antar-entitas, dan manajemen data pada MySQL, PostgreSQL, maupun SQLite |
 | 🧱 **Software Design & OOP** | Penerapan struktur kode modular, konsep OOP (*Inheritance*, *Composition*), serta kolaborasi *version control* berbasis Git |
 
 ---
@@ -109,7 +110,7 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <!-- Main Stats & Top Languages -->
 <a>
-  <img height="160" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RamliFarijiZamhuri&theme=tokyonight&title_color=7aa2f7" alt="GitHub Stats Alternatif" />
+  <img height="160" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RamliFarijiZamhuri&theme=tokyonight&title_color=7aa2f7" alt="GitHub Stats" />
   <img height="160" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RamliFarijiZamhuri&theme=tokyonight" alt="Most Used Languages" />
 </a>
 
@@ -123,22 +124,102 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 ---
 
-## 📌 Featured Project
+## 📌 Featured Projects
 
 <div align="center">
 
-### 🏛️ Portal Registrasi Organisasi Mahasiswa (ORMAWA)
+### 🏛️ 01. SIPO — Portal Pendaftaran Online ORMAWA UNPAM
+*Multi-Tenant Web Application • Security-Hardened • v1.1*
 
-*Multi-Tenant Web Application dengan Role-Based Access Control (RBAC)*
+<br/>
+
+<a href="https://github.com/RamliFarijiZamhuri/SIPO-Sistem-Informasi-Pendaftaran-ORMAWA-" target="_blank">
+  <img src="https://img.shields.io/badge/View_Repository-GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="SIPO Repository" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Express.js-ffffff?style=flat-square&logo=express&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Vitest_%2B_Supertest-6E9F18?style=flat-square&logo=vitest&logoColor=white&labelColor=1a1b26" />
+
+<br/><br/>
+
+Platform *full-stack* multi-tenant untuk mendigitalisasi katalog, rekrutmen, seleksi administrasi, dan Help Desk Organisasi Kemahasiswaan (**BEM, HIMA, UKM**) Universitas Pamulang dengan isolasi data ketat per organisasi.
 
 </div>
 
 | Aspek | Implementasi Teknis |
 | :--- | :--- |
-| 🧩 **Arsitektur Sistem** | Arsitektur *multi-tenant* untuk mengelola pendaftaran berbagai organisasi mahasiswa dalam satu platform terpusat |
-| 🔐 **Autentikasi & RBAC** | Pemisahan hak akses (*Role-Based Access Control*) antara admin kampus, pengurus ORMAWA, dan mahasiswa pendaftar |
-| 🗃️ **Database & Backend** | Struktur database relasional ternormalisasi untuk manajemen data pendaftar, periode seleksi, dan status verifikasi |
-| 🎯 **Tujuan** | Mengotomatisasi proses rekrutmen organisasi kampus agar lebih cepat, terukur, dan terintegrasi secara digital |
+| 🧩 **Multi-Tenant & Anti-IDOR** | Isolasi data ketat per `id_ormawa` (pendaftar, *lazy-load* KTM, profil, audit log & tiket Help Desk `HD-XXXX`) dengan pengawasan terpusat **Super Admin Rektorat** |
+| 🔐 **Autentikasi & Hardening** | **HttpOnly Cookie** (HMAC-SHA256), pencabutan sesi instan via `token_version`, `bcryptjs` (*auto-migrasi* PBKDF2), `helmet` CSP, CORS eksplisit & multi-tier *rate limiting* (`429`) |
+| 🎟️ **Privasi & Help Desk** | Katalog ORMAWA bervalidasi jadwal & kuota, **Kode Registrasi Unik (`SIPO-XXXXXX`)** untuk cek status privat, fitur **Lupa Kode** (verifikasi 3 faktor), serta **Lapor Help Desk** ke Admin ORMAWA |
+| 🎨 **UX Kampus & Testing** | Desain 2-sisi bertema Royal Blue & Gold UNPAM (WCAG 2.2 AA), **Modal Mengambang Terpadu**, email **Nodemailer SMTP** (*fallback* simulasi), ekspor CSV Excel-ready & **12 automated API tests** |
+
+<br/>
+
+---
+
+<div align="center">
+
+### ♻️ 02. Aplikasi Bank Sampah Digital (Trash Bank App)
+*Multi-Role Waste Management & Digital Savings System • v1.0*
+
+<br/>
+
+<img src="https://img.shields.io/badge/Next.js_16-ffffff?style=flat-square&logo=nextdotjs&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/SQLite3-003B57?style=flat-square&logo=sqlite&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Vercel-ffffff?style=flat-square&logo=vercel&logoColor=black&labelColor=1a1b26" />
+
+<br/><br/>
+
+Sistem informasi pengelolaan bank sampah berbasis web yang mendigitalisasi pencatatan setoran sampah warga, tabungan saldo digital, manajemen operasional depo, hingga distribusi stok daur ulang ke mitra pengepul.
+
+</div>
+
+| Aspek | Implementasi Teknis |
+| :--- | :--- |
+| 👥 **RBAC 3 Peran & Middleware** | Proteksi rute otomatis (`src/middleware.ts`) & sesi cookie `HttpOnly` dengan `bcryptjs` untuk **Nasabah (Warga)**, **Petugas Depo**, dan **Pengepul Besar** |
+| ⚖️ **Kasir & Saldo Atomik** | Input timbangan setoran cepat dengan kalkulasi otomatis ke saldo nasabah, pembaruan tarif harga sampah *real-time*, serta persetujuan tarik dana bervalidasi saldo atomik |
+| 📦 **Gudang & Manifest Cargo** | Monitoring stok bersih gudang (*Setoran Masuk − Pembelian Pengepul*), transaksi borongan tervalidasi stok, serta cetak **Surat Jalan Manifest Cargo** skala A4 |
+| 🗄️ **Auto-DDL & Cloud Ready** | Inisialisasi skema relasional & *seeding* data demo otomatis (`initializeDatabase()`), dilengkapi adaptasi *storage* `/tmp` agar siap *deploy* langsung ke **Vercel** |
+
+<br/>
+
+---
+
+<div align="center">
+
+### 🚀 03. UNPAM Space — Campus Ecosystem Super-App
+*Hackathon HIMTIF 2026 • Integrated Student Digital Platform*
+
+<br/>
+
+<img src="https://img.shields.io/badge/Hackathon_HIMTIF_2026-7aa2f7?style=flat-square&logo=academia&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/React_19_%2B_Vite-646CFF?style=flat-square&logo=vite&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Express.js_5-ffffff?style=flat-square&logo=express&logoColor=black&labelColor=1a1b26" />
+<img src="https://img.shields.io/badge/Supabase_PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=black&labelColor=1a1b26" />
+
+<br/><br/>
+
+*"Semua yang kamu butuhkan, dalam satu platform UNPAM SPACE."* — Platform digital terpadu bagi mahasiswa Universitas Pamulang yang menyatukan event kampus, denah interaktif, marketplace COD, direktori kos, barang temuan, dan forum komunitas.
+
+</div>
+
+| Aspek | Implementasi Teknis |
+| :--- | :--- |
+| 🏗️ **Arsitektur Backend-First** | Pemisahan penuh antara frontend (React + Vite + Motion) dan REST API Express 5 + Supabase PostgreSQL & Storage — seluruh validasi & **Custom JWT** terpusat di backend |
+| 🛡️ **Verifikasi Bertingkat (Lv. 0–3)** | Kontrol akses sesuai tingkat risiko: Tamu (publik), Level 1 KTM+NIM (Forum & Barang Temuan), Level 2 KTM+KTP (Marketplace COD), hingga Level 3 Identitas Penuh (Kos & Event Resmi) |
+| 🗺️ **Ekosistem Fitur Kampus** | Mengintegrasikan **Campus Map** interaktif, **Event Kampus** HIMA/UKM, **Marketplace COD**, **Pencarian Kos** sekitar UNPAM, **Barang Hilang/Temuan**, dan **Community/Forum** bergaya Discord |
+| ✨ **Pengalaman & Skalabilitas** | Landing page imersif (*cursor-follow* & *scroll reveal*), navigasi *grid* kartu ber-maskot, serta rancangan model *freemium* (**Unpam Space+**) yang terpisah dari kredibilitas badge verifikasi |
 
 ---
 
