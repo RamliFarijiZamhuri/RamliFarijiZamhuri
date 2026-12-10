@@ -1,16 +1,20 @@
 <div align="center">
 
-# 👋 Halo, Saya Ramli Fariji Zamhuri
+<!-- Aesthetic Wave Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:3b82f6&height=210&section=header&text=Ramli%20Fariji%20Zamhuri&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Software%20Engineer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Header Banner" />
 
-### 💻 Informatics Engineering Student | Full-Stack Web Developer & Software Engineer
+<!-- Dynamic Typing Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications+(React+%26+Next.js);Designing+Clean+RESTful+APIs+%26+Backend+Systems;Applying+OOP%2C+Clean+Code+%26+Software+Architecture;Crafting+Normalized+Relational+Databases" alt="Typing SVG" />
 
-```text
-"Building scalable web applications and clean software architecture, one commit at a time."
-```
+<br/>
+
+<!-- Quick Status & Identity Badges -->
+<img src="https://img.shields.io/badge/Universitas_Pamulang-S1_Teknik_Informatika-1a1b26?style=for-the-badge&logo=academia&logoColor=7aa2f7" alt="Education" />
+<img src="https://img.shields.io/badge/Status-Open_to_Collaborate-1a1b26?style=for-the-badge&logo=githubsponsors&logoColor=7aa2f7" alt="Status" />
+
+<br/><br/>
 
 Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada pengembangan perangkat lunak (**Software Engineering**) dan **Full-Stack Web Development** — mulai dari perancangan antarmuka modern, arsitektur RESTful API, hingga desain database relasional yang efisien.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Development+(React+%26+Next.js);Backend+Engineering+%26+RESTful+APIs;Clean+Code%2C+OOP+%26+Software+Architecture;Relational+Database+Design+%26+Deployment" alt="Typing SVG" />
 
 </div>
 
@@ -106,7 +110,7 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 <!-- Main Stats & Top Languages -->
 <a>
   <img height="160" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RamliFarijiZamhuri&theme=tokyonight&title_color=7aa2f7" alt="GitHub Stats Alternatif" />
-  <img height="160" align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=RamliFarijiZamhuri&layout=compact&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=a9b1d6&icon_color=7aa2f7" alt="Most Used Languages" />
+  <img height="160" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RamliFarijiZamhuri&theme=tokyonight" alt="Most Used Languages" />
 </a>
 
 <!-- Streak & Profile Details -->
@@ -140,18 +144,27 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <div align="center">
 
-### 📫 Let's Connect
+### 🤝 Let's Connect & Collaborate
 
-<img src="https://img.shields.io/badge/GitHub-RamliFarijiZamhuri-181717?style=for-the-badge&logo=github&logoColor=white" />
+*Suka berdiskusi tentang **Full-Stack Web Development**, **Software Architecture**, atau **API & Database Design**.*
+
+<br/>
+
+<a href="https://github.com/RamliFarijiZamhuri" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-RamliFarijiZamhuri-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" alt="GitHub Profile" />
+</a>
+<a href="https://github.com/RamliFarijiZamhuri?tab=repositories" target="_blank">
+  <img src="https://img.shields.io/badge/Explore-Repositories-1a1b26?style=for-the-badge&logo=git&logoColor=7aa2f7" alt="Repositories" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=RamliFarijiZamhuri&style=for-the-badge&color=7aa2f7&labelColor=1a1b26&label=Profile+Views" alt="Profile Views" />
 
 <br/><br/>
 
-**"Good software starts with clean architecture — built to scale, designed for users."**
+*"Good software starts with clean architecture — built to scale, designed for users."*
 
-<img src="https://komarev.com/ghpvc/?username=RamliFarijiZamhuri&style=flat-square&color=58A6FF&label=Profile+Views" />
+<br/>
+
+<!-- Aesthetic Wave Footer Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1a1b26&height=120&section=footer" width="100%" alt="Footer Banner" />
 
 </div>
-
-```text
-Suka berdiskusi tentang Full-Stack Web Development, Software Engineering, atau API & Database Architecture. Let's connect!
-```
