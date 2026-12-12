@@ -110,8 +110,8 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <!-- Main Stats & Top Languages -->
 <a>
-  <img height="160" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RamliFarijiZamhuri&theme=tokyonight&title_color=7aa2f7" alt="GitHub Stats" />
-  <img height="160" align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RamliFarijiZamhuri&theme=tokyonight" alt="Most Used Languages" />
+  <img height="160" align="center" src="https://github-readme-stats.vercel.app/api?username=RamliFarijiZamhuri&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="160" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamliFarijiZamhuri&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </a>
 
 <!-- Streak & Profile Details -->
