@@ -110,7 +110,7 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <!-- Main Stats & Top Languages -->
 <a>
-  <img height="160" align="center" src="https://github-readme-stats.vercel.app/api?username=RamliFarijiZamhuri&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="160" align="center" src="https://github-readme-stats.vercel.app/api?username=RamliFarijiZamhuri&show_icons=true&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" alt="GitHub Stats" />
   <img height="160" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamliFarijiZamhuri&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </a>
 
