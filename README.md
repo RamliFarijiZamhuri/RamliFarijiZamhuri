@@ -23,12 +23,12 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 ## 🧠 About Me
 
 - 🎓 Mahasiswa **S1 Teknik Informatika**, Universitas Pamulang dengan fokus utama pada **Software Engineering** dan **Web Development**
-- 💻 Membangun aplikasi web *end-to-end* menggunakan ekosistem **JavaScript & TypeScript** (**React, Next.js, Node.js, Express.js**)
-- 🧱 Menerapkan prinsip **Object-Oriented Programming (OOP)** (*Inheritance* & *Composition*), *modular architecture*, dan *clean code*
-- 🗄️ Merancang skema **Relational Database** yang ternormalisasi (**MySQL / PostgreSQL / SQLite**) lengkap dengan autentikasi dan *Role-Based Access Control* (RBAC)
-- 🚀 Terbiasa dengan alur pengembangan modern menggunakan **Git/GitHub**, pengujian otomatis (**Vitest / Supertest** & **Postman**), serta *deployment* aplikasi ke **Vercel**
+- 💻 Membangun aplikasi web _end-to-end_ menggunakan ekosistem **JavaScript & TypeScript** (**React, Next.js, Node.js, Express.js**)
+- 🧱 Menerapkan prinsip **Object-Oriented Programming (OOP)** (_Inheritance_ & _Composition_), _modular architecture_, dan _clean code_
+- 🗄️ Merancang skema **Relational Database** yang ternormalisasi (**MySQL / PostgreSQL / SQLite**) lengkap dengan autentikasi dan _Role-Based Access Control_ (RBAC)
+- 🚀 Terbiasa dengan alur pengembangan modern menggunakan **Git/GitHub**, pengujian otomatis (**Vitest / Supertest** & **Postman**), serta _deployment_ aplikasi ke **Vercel**
 - 💬 Ajak diskusi soal: **Full-Stack Web Dev, Software Architecture, REST API Design, atau Database Optimization**
-- ⚡ Fun fact: *Kode yang bersih dan terstruktur jauh lebih mudah dirawat daripada kode yang sekadar "jalan"*
+- ⚡ Fun fact: _Kode yang bersih dan terstruktur jauh lebih mudah dirawat daripada kode yang sekadar "jalan"_
 
 ---
 
@@ -86,12 +86,12 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <br/>
 
-| Bidang | Fokus Pengembangan |
-| :--- | :--- |
-| 🎨 **Frontend Engineering** | Membangun UI web yang responsif, interaktif, dan *component-based* menggunakan React, Next.js, dan Tailwind CSS |
-| ⚙️ **Backend & API Development** | Merancang logika server, validasi data, autentikasi, serta RESTful API yang terstruktur dengan Node.js & Express.js |
-| 🗄️ **Database Architecture** | Perancangan skema relasional ternormalisasi, relasi antar-entitas, dan manajemen data pada MySQL, PostgreSQL, maupun SQLite |
-| 🧱 **Software Design & OOP** | Penerapan struktur kode modular, konsep OOP (*Inheritance*, *Composition*), serta kolaborasi *version control* berbasis Git |
+| Bidang                           | Fokus Pengembangan                                                                                                          |
+| :------------------------------- | :-------------------------------------------------------------------------------------------------------------------------- |
+| 🎨 **Frontend Engineering**      | Membangun UI web yang responsif, interaktif, dan _component-based_ menggunakan React, Next.js, dan Tailwind CSS             |
+| ⚙️ **Backend & API Development** | Merancang logika server, validasi data, autentikasi, serta RESTful API yang terstruktur dengan Node.js & Express.js         |
+| 🗄️ **Database Architecture**     | Perancangan skema relasional ternormalisasi, relasi antar-entitas, dan manajemen data pada MySQL, PostgreSQL, maupun SQLite |
+| 🧱 **Software Design & OOP**     | Penerapan struktur kode modular, konsep OOP (_Inheritance_, _Composition_), serta kolaborasi _version control_ berbasis Git |
 
 ---
 
@@ -108,12 +108,6 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <br/><br/>
 
-<!-- Main Stats & Top Languages -->
-<a>
-  <img height="160" align="center" src="https://github-readme-stats.vercel.app/api?username=RamliFarijiZamhuri&show_icons=true&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" alt="GitHub Stats" />
-  <img height="160" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamliFarijiZamhuri&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" alt="Most Used Languages" />
-</a>
-
 <!-- Streak & Profile Details -->
 <a>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=RamliFarijiZamhuri&theme=tokyonight&hide_border=true&mode=compact" height="160" alt="GitHub Streak" />
@@ -129,7 +123,8 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 <div align="center">
 
 ### 🏛️ 01. SIPO — Portal Pendaftaran Online ORMAWA UNPAM
-*Multi-Tenant Web Application • Security-Hardened • v1.1*
+
+_Multi-Tenant Web Application • Security-Hardened • v1.1_
 
 <br/>
 
@@ -148,16 +143,16 @@ Mahasiswa Teknik Informatika (S1) di **Universitas Pamulang** yang berfokus pada
 
 <br/><br/>
 
-Platform *full-stack* multi-tenant untuk mendigitalisasi katalog, rekrutmen, seleksi administrasi, dan Help Desk Organisasi Kemahasiswaan (**BEM, HIMA, UKM**) Universitas Pamulang dengan isolasi data ketat per organisasi.
+Platform _full-stack_ multi-tenant untuk mendigitalisasi katalog, rekrutmen, seleksi administrasi, dan Help Desk Organisasi Kemahasiswaan (**BEM, HIMA, UKM**) Universitas Pamulang dengan isolasi data ketat per organisasi.
 
 </div>
 
-| Aspek | Implementasi Teknis |
-| :--- | :--- |
-| 🧩 **Multi-Tenant & Anti-IDOR** | Isolasi data ketat per `id_ormawa` (pendaftar, *lazy-load* KTM, profil, audit log & tiket Help Desk `HD-XXXX`) dengan pengawasan terpusat **Super Admin Rektorat** |
-| 🔐 **Autentikasi & Hardening** | **HttpOnly Cookie** (HMAC-SHA256), pencabutan sesi instan via `token_version`, `bcryptjs` (*auto-migrasi* PBKDF2), `helmet` CSP, CORS eksplisit & multi-tier *rate limiting* (`429`) |
-| 🎟️ **Privasi & Help Desk** | Katalog ORMAWA bervalidasi jadwal & kuota, **Kode Registrasi Unik (`SIPO-XXXXXX`)** untuk cek status privat, fitur **Lupa Kode** (verifikasi 3 faktor), serta **Lapor Help Desk** ke Admin ORMAWA |
-| 🎨 **UX Kampus & Testing** | Desain 2-sisi bertema Royal Blue & Gold UNPAM (WCAG 2.2 AA), **Modal Mengambang Terpadu**, email **Nodemailer SMTP** (*fallback* simulasi), ekspor CSV Excel-ready & **12 automated API tests** |
+| Aspek                           | Implementasi Teknis                                                                                                                                                                               |
+| :------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 🧩 **Multi-Tenant & Anti-IDOR** | Isolasi data ketat per `id_ormawa` (pendaftar, _lazy-load_ KTM, profil, audit log & tiket Help Desk `HD-XXXX`) dengan pengawasan terpusat **Super Admin Rektorat**                                |
+| 🔐 **Autentikasi & Hardening**  | **HttpOnly Cookie** (HMAC-SHA256), pencabutan sesi instan via `token_version`, `bcryptjs` (_auto-migrasi_ PBKDF2), `helmet` CSP, CORS eksplisit & multi-tier _rate limiting_ (`429`)              |
+| 🎟️ **Privasi & Help Desk**      | Katalog ORMAWA bervalidasi jadwal & kuota, **Kode Registrasi Unik (`SIPO-XXXXXX`)** untuk cek status privat, fitur **Lupa Kode** (verifikasi 3 faktor), serta **Lapor Help Desk** ke Admin ORMAWA |
+| 🎨 **UX Kampus & Testing**      | Desain 2-sisi bertema Royal Blue & Gold UNPAM (WCAG 2.2 AA), **Modal Mengambang Terpadu**, email **Nodemailer SMTP** (_fallback_ simulasi), ekspor CSV Excel-ready & **12 automated API tests**   |
 
 <br/>
 
@@ -166,7 +161,8 @@ Platform *full-stack* multi-tenant untuk mendigitalisasi katalog, rekrutmen, sel
 <div align="center">
 
 ### ♻️ 02. Aplikasi Bank Sampah Digital (Trash Bank App)
-*Multi-Role Waste Management & Digital Savings System • v1.0*
+
+_Multi-Role Waste Management & Digital Savings System • v1.0_
 
 <br/>
 
@@ -189,12 +185,12 @@ Sistem informasi pengelolaan bank sampah berbasis web yang mendigitalisasi penca
 
 </div>
 
-| Aspek | Implementasi Teknis |
-| :--- | :--- |
-| 👥 **RBAC 3 Peran & Middleware** | Proteksi rute otomatis (`src/middleware.ts`) & sesi cookie `HttpOnly` dengan `bcryptjs` untuk **Nasabah (Warga)**, **Petugas Depo**, dan **Pengepul Besar** |
-| ⚖️ **Kasir & Saldo Atomik** | Input timbangan setoran cepat dengan kalkulasi otomatis ke saldo nasabah, pembaruan tarif harga sampah *real-time*, serta persetujuan tarik dana bervalidasi saldo atomik |
-| 📦 **Gudang & Manifest Cargo** | Monitoring stok bersih gudang (*Setoran Masuk − Pembelian Pengepul*), transaksi borongan tervalidasi stok, serta cetak **Surat Jalan Manifest Cargo** skala A4 |
-| 🗄️ **Auto-DDL & Cloud Ready** | Inisialisasi skema relasional & *seeding* data demo otomatis (`initializeDatabase()`), dilengkapi adaptasi *storage* `/tmp` agar siap *deploy* langsung ke **Vercel** |
+| Aspek                            | Implementasi Teknis                                                                                                                                                       |
+| :------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 👥 **RBAC 3 Peran & Middleware** | Proteksi rute otomatis (`src/middleware.ts`) & sesi cookie `HttpOnly` dengan `bcryptjs` untuk **Nasabah (Warga)**, **Petugas Depo**, dan **Pengepul Besar**               |
+| ⚖️ **Kasir & Saldo Atomik**      | Input timbangan setoran cepat dengan kalkulasi otomatis ke saldo nasabah, pembaruan tarif harga sampah _real-time_, serta persetujuan tarik dana bervalidasi saldo atomik |
+| 📦 **Gudang & Manifest Cargo**   | Monitoring stok bersih gudang (_Setoran Masuk − Pembelian Pengepul_), transaksi borongan tervalidasi stok, serta cetak **Surat Jalan Manifest Cargo** skala A4            |
+| 🗄️ **Auto-DDL & Cloud Ready**    | Inisialisasi skema relasional & _seeding_ data demo otomatis (`initializeDatabase()`), dilengkapi adaptasi _storage_ `/tmp` agar siap _deploy_ langsung ke **Vercel**     |
 
 <br/>
 
@@ -203,7 +199,8 @@ Sistem informasi pengelolaan bank sampah berbasis web yang mendigitalisasi penca
 <div align="center">
 
 ### 🚀 03. UNPAM Space — Campus Ecosystem Super-App
-*Hackathon HIMTIF 2026 • Integrated Student Digital Platform*
+
+_Hackathon HIMTIF 2026 • Integrated Student Digital Platform_
 
 <br/>
 
@@ -222,16 +219,16 @@ Sistem informasi pengelolaan bank sampah berbasis web yang mendigitalisasi penca
 
 <br/><br/>
 
-*"Semua yang kamu butuhkan, dalam satu platform UNPAM SPACE."* — Platform digital terpadu bagi mahasiswa Universitas Pamulang yang menyatukan event kampus, denah interaktif, marketplace COD, direktori kos, barang temuan, dan forum komunitas.
+_"Semua yang kamu butuhkan, dalam satu platform UNPAM SPACE."_ — Platform digital terpadu bagi mahasiswa Universitas Pamulang yang menyatukan event kampus, denah interaktif, marketplace COD, direktori kos, barang temuan, dan forum komunitas.
 
 </div>
 
-| Aspek | Implementasi Teknis |
-| :--- | :--- |
-| 🏗️ **Arsitektur Backend-First** | Pemisahan penuh antara frontend (React + Vite + Motion) dan REST API Express 5 + Supabase PostgreSQL & Storage — seluruh validasi & **Custom JWT** terpusat di backend |
-| 🛡️ **Verifikasi Bertingkat (Lv. 0–3)** | Kontrol akses sesuai tingkat risiko: Tamu (publik), Level 1 KTM+NIM (Forum & Barang Temuan), Level 2 KTM+KTP (Marketplace COD), hingga Level 3 Identitas Penuh (Kos & Event Resmi) |
-| 🗺️ **Ekosistem Fitur Kampus** | Mengintegrasikan **Campus Map** interaktif, **Event Kampus** HIMA/UKM, **Marketplace COD**, **Pencarian Kos** sekitar UNPAM, **Barang Hilang/Temuan**, dan **Community/Forum** bergaya Discord |
-| ✨ **Pengalaman & Skalabilitas** | Landing page imersif (*cursor-follow* & *scroll reveal*), navigasi *grid* kartu ber-maskot, serta rancangan model *freemium* (**Unpam Space+**) yang terpisah dari kredibilitas badge verifikasi |
+| Aspek                                  | Implementasi Teknis                                                                                                                                                                              |
+| :------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🏗️ **Arsitektur Backend-First**        | Pemisahan penuh antara frontend (React + Vite + Motion) dan REST API Express 5 + Supabase PostgreSQL & Storage — seluruh validasi & **Custom JWT** terpusat di backend                           |
+| 🛡️ **Verifikasi Bertingkat (Lv. 0–3)** | Kontrol akses sesuai tingkat risiko: Tamu (publik), Level 1 KTM+NIM (Forum & Barang Temuan), Level 2 KTM+KTP (Marketplace COD), hingga Level 3 Identitas Penuh (Kos & Event Resmi)               |
+| 🗺️ **Ekosistem Fitur Kampus**          | Mengintegrasikan **Campus Map** interaktif, **Event Kampus** HIMA/UKM, **Marketplace COD**, **Pencarian Kos** sekitar UNPAM, **Barang Hilang/Temuan**, dan **Community/Forum** bergaya Discord   |
+| ✨ **Pengalaman & Skalabilitas**       | Landing page imersif (_cursor-follow_ & _scroll reveal_), navigasi _grid_ kartu ber-maskot, serta rancangan model _freemium_ (**Unpam Space+**) yang terpisah dari kredibilitas badge verifikasi |
 
 ---
 
@@ -239,7 +236,7 @@ Sistem informasi pengelolaan bank sampah berbasis web yang mendigitalisasi penca
 
 ### 🤝 Let's Connect & Collaborate
 
-*Suka berdiskusi tentang **Full-Stack Web Development**, **Software Architecture**, atau **API & Database Design**.*
+_Suka berdiskusi tentang **Full-Stack Web Development**, **Software Architecture**, atau **API & Database Design**._
 
 <br/>
 
@@ -253,7 +250,7 @@ Sistem informasi pengelolaan bank sampah berbasis web yang mendigitalisasi penca
 
 <br/><br/>
 
-*"Good software starts with clean architecture — built to scale, designed for users."*
+_"Good software starts with clean architecture — built to scale, designed for users."_
 
 <br/>
 
