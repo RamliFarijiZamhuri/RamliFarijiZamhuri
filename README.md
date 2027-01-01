@@ -1,21 +1,21 @@
-Hi! I'm **Ramli Fariji Zamhuri**, an Informatics Engineering (S1) student at **Universitas Pamulang** 🇮🇩. I focus on **Full-Stack Web Development** and **Software Engineering** — building end-to-end web apps with clean code, OOP, structured RESTful APIs, and normalized relational databases. If you find my projects useful and want to support my work, consider giving me a follow or starring my repositories. Every bit of support is appreciated. Thank you!
+Halo! Saya **Ramli Fariji Zamhuri**, mahasiswa **S1 Teknik Informatika** di **Universitas Pamulang** 🇮🇩. Fokus saya di **Full-Stack Web Development** dan **Software Engineering** — membangun aplikasi web *end-to-end* dengan *clean code*, OOP, RESTful API terstruktur, dan database relasional ternormalisasi. Kalau project saya bermanfaat dan kamu ingin mendukung karya saya, silakan *follow* atau beri *star* pada repositori saya. Terima kasih!
 
-- **Languages:** JavaScript, TypeScript, and Python
-- **Frontend:** HTML5, CSS3, Tailwind CSS, React, Next.js, and Vite
-- **Backend & API:** Node.js, Express.js, and REST API
-- **Databases:** MySQL, PostgreSQL, SQLite, and Supabase
-- **Tools & Testing:** Git, GitHub, VS Code, Vitest, Supertest, Postman, and Vercel
+- **Bahasa:** JavaScript, TypeScript, dan Python
+- **Frontend:** HTML5, CSS3, Tailwind CSS, React, Next.js, dan Vite
+- **Backend & API:** Node.js, Express.js, dan REST API
+- **Database:** MySQL, PostgreSQL, SQLite, dan Supabase
+- **Tools & Testing:** Git, GitHub, VS Code, Vitest, Supertest, Postman, dan Vercel
 
 > [!NOTE]
-> The technologies and tools listed above are not my limit as a developer. I can adapt to any language or stack based on project requirements.
+> Teknologi dan tools di atas bukanlah batasan saya sebagai developer. Saya dapat beradaptasi dengan bahasa maupun *stack* apa pun sesuai kebutuhan project.
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/farraway) [![Saweria](https://img.shields.io/badge/Saweria-Support_me-FAAD14?style=flat&logo=buymeacoffee&logoColor=white)](https://saweria.co/FarrAway)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Dukung_Saya-FF5E5B?style=flat&logo=ko-fi&logoColor=white)](https://ko-fi.com/farraway) [![Saweria](https://img.shields.io/badge/Saweria-Dukung_Saya-FAAD14?style=flat&logo=buymeacoffee&logoColor=white)](https://saweria.co/FarrAway)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/RamliFarijiZamhuri) [![Repositories](https://img.shields.io/badge/Repositories-1a1b26?style=flat&logo=git&logoColor=7aa2f7)](https://github.com/RamliFarijiZamhuri?tab=repositories) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ramlif828@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://portfolio-ramli-nextjs.vercel.app/) ![Profile Views](https://komarev.com/ghpvc/?username=RamliFarijiZamhuri&style=flat&color=7aa2f7&labelColor=1a1b26&label=Views)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/RamliFarijiZamhuri) [![Repositori](https://img.shields.io/badge/Repositori-1a1b26?style=flat&logo=git&logoColor=7aa2f7)](https://github.com/RamliFarijiZamhuri?tab=repositories) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ramlif828@gmail.com) [![Portofolio](https://img.shields.io/badge/Portofolio-000000?style=flat&logo=vercel&logoColor=white)](https://portfolio-ramli-nextjs.vercel.app/) ![Kunjungan Profil](https://komarev.com/ghpvc/?username=RamliFarijiZamhuri&style=flat&color=7aa2f7&labelColor=1a1b26&label=Views)
 
 ---
 
-## 📊 GitHub Activity & Stats
+## 📊 Aktivitas & Statistik GitHub
 
 <div align="center">
 
